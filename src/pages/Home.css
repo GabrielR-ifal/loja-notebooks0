@@ -1,0 +1,73 @@
+body{
+    background-color: black;
+}
+
+.body{
+    background-color: black;
+    background-image: url('/src/img/round6bg.webp');
+    background-repeat: no-repeat;
+    background-position-x: center;
+    width: 98.7vw;
+    min-height: 100vh;
+    background-size: 100%;
+}
+
+.homeclasse{
+    /* clip-path: circle(85%); */
+    min-height: 100vh;
+    /* background: rgb(0,0,0); */
+    background: linear-gradient(180deg, #ff000000 0%, #00ff0000 75%, #323432 100%);
+    /*  */
+    width: 98.7vw;
+    
+    
+}
+
+.divTituloHome{
+    padding-top: 38vh;
+    padding-left: 5vh;
+}
+
+.scrolls1{
+    padding-left: 5vh;
+    padding-top: 9vh;
+}
+
+.scrolls2{
+    padding-left: 5vh;
+    padding-top: 7vh;
+}
+
+.scrolls3{
+    padding-left: 5vh;
+    padding-top: 7vh;
+}
+
+.scrolls4{
+    padding-left: 5vh;
+    padding-top: 7vh;
+}
+
+.spamestrang{
+    color: rgb(227, 217, 217);
+    font-size: 28px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.divspam{
+    padding-left: 5px;
+    padding-bottom: 10px;
+}
+
+.divspamALT{
+    padding-left: 5px;
+}
+
+.navbar{
+    position: fixed;
+    width: 100%;
+    background-color: rgb(24, 24, 24);
+    z-index: 10;
+}
+

@@ -1,0 +1,15 @@
+.div{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+};
+
+.divpai{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+};
+
+.span{
+    color: white;
+};

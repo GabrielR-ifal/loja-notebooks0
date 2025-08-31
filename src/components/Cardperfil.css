@@ -1,0 +1,30 @@
+.card-perfil{
+    display: flex;
+    flex-direction: column;
+}
+
+.card-perfil:hover > .foto{
+    outline: solid 4px #ffffff;
+    outline-offset: -4px;
+    box-sizing: border-box;
+}
+
+.perfilfoto{
+    width: 128px;
+    height: 128px;
+    object-fit: cover;
+
+    border-radius: 4px;
+}
+
+.nome{
+    color: #999999;
+    font-size: 18px;
+    font-weight: 500;
+    padding-left: 40px;
+    padding-top: 10px;
+}
+
+.card-perfil:hover > .nome{
+    color: #ffffff;
+}

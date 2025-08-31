@@ -1,0 +1,124 @@
+.divFILHOtitulo{
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+
+}
+
+.divPAItitulo{
+    display: flex;
+    flex-direction: row;
+    /* backdrop-filter: blur(5px); */
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.spaniconezin{
+    color: white;
+    padding-top: 8px;
+    font-size: 14px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.iconezinNetflix{
+    height: 30px;
+}
+
+/*---------------BOTÕES------------------*/
+
+.botaoASS{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding-right: 33px;
+    padding-left: 25px;
+    justify-content: center;
+    align-items: center;
+    opacity: 81%;
+    border-radius: 10px;
+    width: 20.1vh;
+}
+
+.botaoINFO{
+    display: flex;
+    flex-direction: row;
+    background-color: gray;
+    gap: 10px;
+    height: 70px;
+    width: 340px;
+    justify-content: center;
+    align-items: center;
+    padding-right: 33px;
+    opacity: 81%;
+    border-radius: 10px;
+}
+
+.botoes{
+    padding-top: 15px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    /* border: solid 15px blue; */
+    justify-content: center;
+}
+
+.imgINFO{
+    color: white;
+    width: 40px;
+    height: 40px;
+}
+
+.imgASS{
+    width: 30px;
+    height: 30px;
+}
+
+.spanINFO{
+    color: white;
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.spanASS{
+    font-weight: 900;
+    font-size: 25px;
+}
+
+/*--------------------ANIMAÇÕES DE BOTÃO----------------------*/
+.botaoASS:hover{
+    opacity: 58%;
+}
+
+.botaoINFO:hover{
+    opacity: 58%;
+}
+
+/*-------------------------IDADE E VOLUME----------------------------------*/
+
+
+.classIDADEVOL{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+
+}
+
+.volumeICON{
+    height: 40px;
+    width: 40px;
+    color: white;
+    border-radius: 50%;
+    outline: solid 3px;
+}
+
+.idadeICON{
+    height: 40px;
+    width: 40px;
+    padding-left: 15px;
+}
+
+.DIVidadeICON{
+    border-radius: 4px;
+    border-left: solid 7px white;
+    width: 150px;
+}

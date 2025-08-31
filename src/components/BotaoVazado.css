@@ -1,0 +1,17 @@
+.botao-vazado{
+    padding: 12px 24px;
+    color: #999999;
+    border: solid 1px #999999;
+}
+
+.botaovazadodiv{
+    padding-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 90px;
+}
+
+.botaovazadodiv:hover > .botao-vazado{
+    color: #f5f5f5;
+}

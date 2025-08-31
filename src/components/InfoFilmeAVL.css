@@ -1,0 +1,77 @@
+.blocaotexto{
+    padding: 30px;
+    width: 700px;
+}
+.divprincipal{
+    display: flex;
+    flex-direction: row;
+}
+
+.divFilho1{
+    display: flex;
+    flex-direction: row;
+    gap: 9px;
+    padding-top: 10px;
+}
+
+.estrela{
+    height: 20px;
+    width: 90px;
+}
+
+.span{
+    color: rgba(255, 255, 255, 0.589);
+}
+
+.titulo1{
+    color: white;
+    font-size: 35px;
+    padding-left: 4px;
+}
+
+.parasita1{
+    height: 600px;
+    width: 1200px;
+}
+
+.tipo1{
+    background-color: rgba(128, 128, 128, 0.699);
+    color: rgba(255, 255, 255, 0.589);
+}
+
+.tipo2{
+    background-color: rgb(122, 122, 122);
+    color: black;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.sinopse{
+    color: rgba(128, 128, 128, 0.918);
+    display: flex;
+    flex-direction: column;
+    padding-top: 12px;
+    font-size: 20px;
+}
+
+.trophy{
+    color: black;
+    background-color: red;
+    height: 27px;
+    width: 30px;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.divPremios{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding-top: 15px;
+}
+
+.sinopse2{
+    display: flex;
+    flex-direction: column;
+    color: rgba(255, 255, 255, 0.589);
+}

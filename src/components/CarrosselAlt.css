@@ -1,0 +1,55 @@
+.CarrosselAlt{
+    width: 100%;
+    overflow-x: scroll;
+    display: flex;
+    flex-direction: row;
+    gap: 2vh;
+    /* border: solid 3px red; */
+}
+
+
+.scrollsdiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+/* .scrollsdiv:last-child .divcarrosselALT{
+    left: 250px;
+} */
+
+.spanNum{
+    font-size: 300px;
+    font-family:fantasy;
+    color: black;
+    -webkit-text-stroke: 5px gray;
+    /* position: absolute; */
+    /* border: solid 2px red; */
+}
+
+.divcarrosselALT{
+    display: flex;
+    position: relative;
+    margin-left: -23px;
+
+}
+
+.imgALT1{
+    height: 29vh;
+    width: 20vh;
+}
+
+.imgALT2{
+    height: 40px;
+    position: absolute;
+    top: 5px;
+}
+
+.altposicao{
+    display: flex;
+    align-items: center;
+    /* position: relative; */
+}
+
+/* .ALTdiv{
+    /* padding-left: 90px; */
