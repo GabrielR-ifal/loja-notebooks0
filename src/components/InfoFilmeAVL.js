@@ -2,6 +2,8 @@ import './InfoFilmeAVL.css';
 import parasite from '../img/parasyteTHEgrey.avif';
 import estrelas from '../img/5estrelasNET.png';
 import { FaTrophy } from "react-icons/fa6";
+import { IoIosArrowUp } from "react-icons/io";
+import { FaPlay } from "react-icons/fa";
 
 function InfoFilmeAVL(){
     return(
@@ -28,9 +30,20 @@ function InfoFilmeAVL(){
                         <span>Series Film Award, 28º Bucheon International Fantastic Film Festival BIFAN</span>
                         <span>Melhores Efeitos Visuais no Asia Contents Awards & Global OTT Awards</span>
                     </div>
+
                 </div>
-                    
-            </div>
+                    <div className='conjuntobotoes'>
+                        <button type='button' className='botaoASS2'>
+                            <FaPlay className='imgASS2'/>
+                            <span className='spanASS2'>Assistir</span>
+                        </button>
+
+                        <button type='button' className='botaoLIST'>
+                            <IoIosArrowUp  className='imgLIST'/>
+                            <span className='spanLIST'>Adicionar à lista</span>
+                        </button>
+                    </div>
+                </div>
 
             <div className='blocaoimagemfilme'>
                 <img src={parasite} alt='' className='parasita1'/>

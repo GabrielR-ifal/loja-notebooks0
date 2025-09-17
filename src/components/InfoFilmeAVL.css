@@ -32,6 +32,16 @@
 .parasita1{
     height: 600px;
     width: 1200px;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 30%, black 100%);
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: cover;
+    mask-image: linear-gradient(to right, transparent 0%, black 30%, black 100%);
+    mask-repeat: no-repeat;
+    mask-size: cover;
+    -webkit-mask-image: 
+    linear-gradient(to right, transparent 0%, black 20%, black 100%),
+    linear-gradient(to top, transparent 0%, black 20%, black 100%);
+    -webkit-mask-composite: destination-in;
 }
 
 .tipo1{
@@ -74,4 +84,88 @@
     display: flex;
     flex-direction: column;
     color: rgba(255, 255, 255, 0.589);
+}
+
+/*////////////////////////////////////////////
+///////////////////////////////////////////*/
+
+.botaoLIST{
+    display: flex;
+    flex-direction: row;
+    background-color: gray;
+    gap: 10px;
+    height: 70px;
+    width: 340px;
+    justify-content: center;
+    align-items: center;
+    padding-right: 33px;
+    opacity: 81%;
+    border-radius: 10px;
+}
+
+.botaoLIST:hover{
+    background-color: rgba(128, 128, 128, 0.425);
+}
+
+.botaoLIST:hover > .spanLIST{
+    color: rgb(238, 238, 238);
+}
+
+.botaoLIST:hover > .imgLIST{
+    color: white;
+}
+
+.botaoASS2:hover{
+    background-color: red;
+}
+
+.botaoASS2:hover > .spanASS2{
+    color: white;
+}
+
+.botaoASS2:hover > .imgASS2{
+    color: white;
+}
+
+.botaoASS2{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    padding-right: 33px;
+    padding-left: 25px;
+    justify-content: center;
+    align-items: center;
+    opacity: 81%;
+    border-radius: 10px;
+    width: 20.1vh;
+}
+
+.imgLIST{
+    color: rgba(255, 255, 255, 0.685);
+    width: 40px;
+    height: 40px;
+}
+
+.imgASS2{
+    width: 30px;
+    height: 30px;
+}
+
+.spanLIST{
+    color: rgba(255, 255, 255, 0.685);
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.spanASS2{
+    font-weight: 900;
+    font-size: 25px;
+}
+
+.conjuntobotoes{
+    display: flex;
+    flex-direction: row;
+    padding-top: 85px;
+    padding-left: 12px;
+    gap: 25px;
 }
