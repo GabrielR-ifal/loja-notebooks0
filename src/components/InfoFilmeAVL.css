@@ -42,6 +42,7 @@
     linear-gradient(to right, transparent 0%, black 20%, black 100%),
     linear-gradient(to top, transparent 0%, black 20%, black 100%);
     -webkit-mask-composite: destination-in;
+    mask-composite: intersect;
 }
 
 .tipo1{

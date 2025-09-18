@@ -1,6 +1,7 @@
 import './NavBar.css'
 import logo from '../img/netflix-logo-transparente.png'
 import { FaRegUser } from "react-icons/fa6";
+import { Link } from 'react-router-dom';
 
 
 // As entradas de um componente devem estar entre chaves.
@@ -12,7 +13,9 @@ function NavBar(){
 
             <div className='nav-bar'>
                 <img className='logotipo' src={logo} />
-                <a className='link'> Início </a>
+                <Link to="/home" className="">
+                    <a className='link'> Início </a>
+                </Link>
                 <a className='link'> Séries </a>
                 <a className='link'> Filmes </a>
                 <a className='link'> Originais </a>
